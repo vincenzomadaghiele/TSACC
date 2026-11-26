@@ -1,0 +1,8 @@
+OSC1: Frequency
+OSC2: Frequency
+RUN1: Amount
+RUN2: Amount
+Filter: Frequency
+Filter: Resonance
+Filter: Rungler_amount
+Filter: Sweep

@@ -1,0 +1,8 @@
+density
+grain-duration
+start-position
+frequency
+position_variance
+duration_variance
+rate_variance
+trigger_variance

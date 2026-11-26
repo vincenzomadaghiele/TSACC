@@ -1,0 +1,8 @@
+frequency
+c0
+c1
+c2
+lfo_rate
+l0
+l1
+l2
